@@ -1,0 +1,67 @@
+# Verified Referral & Promo Codes — Master Index (December 2026)
+
+A curated, regularly checked directory of working referral codes, direct invite links, and cross-platform walkthroughs published across [Best Referral Links](https://bestreferrallinks.com), [Substack](https://samkcodes.substack.com), [Spotify](https://open.spotify.com/show/5fsOMId6R0kA1lB91Oh8fc), Prezi, and SlideShare.
+
+> **Disclosure:** I may earn a referral reward or affiliate commission if you sign up or make a qualifying purchase using the codes or links below. Official program terms always apply.
+
+*Last verified: December 24, 2026*
+
+---
+
+## Featured #1: 7-Eleven App Referral Code `ukmujz`
+
+Use **7-Eleven app referral code `ukmujz`** or open the official invite link [`7-eleven.smart.link/678wkb4l1?cp_0=ukmujz`](https://7-eleven.smart.link/678wkb4l1?cp_0=ukmujz) when registering a new 7REWARDS account to receive **1,000 7REWARDS points automatically**. The official invite also highlights up to **$15 in welcome value**, including an **11 cents per gallon fuel welcome offer** for your first 7 fuel purchases or first 90 days of enrollment (whichever ends first).
+
+- **Full Markdown Walkthrough:** [`codes/7-eleven-app-referral-code-ukmujz.md`](codes/7-eleven-app-referral-code-ukmujz.md)
+- **Best Referral Links Guide:** [bestreferrallinks.com/7-eleven-app-referral-code](https://bestreferrallinks.com/7-eleven-app-referral-code)
+- **Substack Guide:** [7-Eleven App Referral Code ukmujz (Dec 2026)](https://samkcodes.substack.com/p/7-eleven-app-referral-code-ukmujz)
+- **Spotify Audio Guide:** [Listen on Spotify](https://open.spotify.com/episode/7xYDgZANlq6kdAEMcOk2ME)
+- **Prezi Visual Walkthrough:** [View on Prezi](https://prezi.com/page/aMo95suF1tbotBe5GKXLbj/)
+
+*Note: This code is for the 7-Eleven app and 7REWARDS, not the separate 7NOW delivery app.*
+
+---
+
+## All Verified Codes — Wave 3 Master Index (Dec 2026)
+
+| Program | Code | Verified Offer | Guides & Platforms |
+| --- | --- | --- | --- |
+| **#1 7-Eleven App** | `ukmujz` | 1,000 7REWARDS points automatically + up to $15 welcome value (11¢/gal fuel offer) | [Guide](codes/7-eleven-app-referral-code-ukmujz.md) · [BRL](https://bestreferrallinks.com/7-eleven-app-referral-code) · [Substack](https://samkcodes.substack.com/p/7-eleven-app-referral-code-ukmujz) · [Spotify](https://open.spotify.com/episode/7xYDgZANlq6kdAEMcOk2ME) · [Prezi](https://prezi.com/page/aMo95suF1tbotBe5GKXLbj/) |
+| **Fomo** | `vipstock` | 10% off standard trading fees (0.50% -> 0.45%) | [Guide](codes/fomo-referral-code-vipstock.md) · [BRL](https://bestreferrallinks.com/fomo-referral-code) · [Substack](https://samkcodes.substack.com/p/fomo-referral-code-vipstock-dec-2026) · [Spotify](https://open.spotify.com/episode/2n2XvEJ1vSx6Rw2hUPayra) · [Prezi](https://prezi.com/page/cjNTtkpWmuMH7tDGbVhPh4/) · [SlideShare](https://www.slideshare.net/slideshow/fomo-referral-code-vipstock-dec-2026-10-off-trading-fees/289677287) |
+| **Axiom Trade** | `vipjoin` | 10% off trading fees (1.00% -> 0.90% starting fee) | [Guide](codes/axiom-trade-referral-code-vipjoin.md) · [BRL](https://bestreferrallinks.com/axiom-referral-code) · [Substack](https://samkcodes.substack.com/p/axiom-trade-referral-code-vipjoin) · [Spotify](https://open.spotify.com/episode/4DtsF79vpFpuFA4vlLEc24) · [Prezi](https://prezi.com/page/9457dXxEMLf76GkeXkiapB/) · [SlideShare](https://www.slideshare.net/slideshow/axiom-trade-referral-code-vipjoin-dec-2026-10-off-fees/289677294) |
+| **GMGN** | `viptrades` | Direct invite link (no fixed published user discount; service fee up to 1%) | [Guide](codes/gmgn-referral-code-viptrades.md) · [BRL](https://bestreferrallinks.com/gmgn-referral-code) · [Substack](https://samkcodes.substack.com/p/gmgn-referral-code-viptrades-dec) · [Spotify](https://open.spotify.com/episode/4rF3iwtC1lAiRFaNeElC1s) · [Prezi](https://prezi.com/page/vxSuFhvTMnkcdX6BA1Bhco/) · [SlideShare](https://www.slideshare.net/slideshow/gmgn-referral-code-viptrades-dec-2026-invite-link-guide/289677295) |
+| **ClutchPacks** | `REALRIPS20` | 20% off first digital pack at checkout (18+) | [Guide](codes/clutchpacks-promo-code-realrips20.md) · [BRL](https://bestreferrallinks.com/clutchpacks-referral-code) · [Substack](https://samkcodes.substack.com/p/clutchpacks-promo-code-realrips20) · [Spotify](https://open.spotify.com/episode/4Du7UzA1AO2uS4gRe9v6dE) · [Prezi](https://prezi.com/page/xtsfRzkNQqBmRbKQr8AkWa/) |
+| **Packed** | `45STZQ` | Free packs invite (enter before first deposit; 18+ US iOS) | [Guide](codes/packed-referral-code-45stzq.md) · [BRL](https://bestreferrallinks.com/packed-referral-code) · [Substack](https://samkcodes.substack.com/p/packed-referral-code-45stzq-dec-2026) · [Spotify](https://open.spotify.com/episode/50DrgRa5qjvEfBI0Z4by6r) · [Prezi](https://prezi.com/page/h9PVhZ4TM6U8WzWYk4GfGe/) |
+| **Triumph Rips** | `IQAVLWX` | Free starter or basic pack (enter at signup or within 7 days of first deposit; 18+) | [Guide](codes/triumph-rips-referral-code-iqavlwx.md) · [BRL](https://bestreferrallinks.com/triumph-rips-referral-code) · [Substack](https://samkcodes.substack.com/p/triumph-rips-referral-code-iqavlwx) · [Spotify](https://open.spotify.com/episode/2mW9lBqmdFoZqxOAvZrwtS) · [Prezi](https://prezi.com/page/a3bzeXei38GLsXUr5Q46Hm/) |
+| **Coverd Arcade** | `VIPJOIN` | 10 Coverd Cash after a single $10+ coin purchase (18+, separate from Coverd Packs) | [Guide](codes/coverd-arcade-referral-code-vipjoin.md) · [BRL](https://bestreferrallinks.com/coverd-referral-code) · [Substack](https://samkcodes.substack.com/p/coverd-arcade-referral-code-vipjoin) · [Spotify](https://open.spotify.com/episode/60pXhRNOyenYI3gD8ZVLQf) · [Prezi](https://prezi.com/page/a6L13zLRQhuE4xfqUmqLYS/) |
+| **KAST** | `B4BBSID8` | 10% off first paid membership ($100 off Premium / $1,000 off Private) | [Guide](codes/kast-referral-code-b4bbsid8.md) · [BRL](https://bestreferrallinks.com/kast-referral-code) · [Substack](https://samkcodes.substack.com/p/kast-referral-code-b4bbsid8-dec-2026) · [Spotify](https://open.spotify.com/episode/57FN5Bp7iEGp7h7P1Wl6pJ) · [Prezi](https://prezi.com/page/4B3XzbDRa7VzfBLyVN3pFW/) |
+| **Speed Survivor** | `3HDC6GC5` | $25 in contest credit (Speed Dollars) after $10+ first deposit (18+, 37 states + DC) | [Guide](codes/speed-survivor-referral-code-3hdc6gc5.md) · [BRL](https://bestreferrallinks.com/speed-survivor-referral-code) · [Substack](https://samkcodes.substack.com/p/speed-survivor-referral-code-3hdc6gc5) · [Spotify](https://open.spotify.com/episode/5lHohcPTcfKpVdfg6igjYb) · [Prezi](https://prezi.com/page/5o6xszrLBwLXRugfkAkgUz/) |
+
+---
+
+## Wave 1 & Wave 2 Guides Archive
+
+Additional verified referral code guides published on Best Referral Links and Substack:
+
+- **Pump.fun (`VipGoat`):** [Best Referral Links](https://bestreferrallinks.com/pump-fun-referral-code) · [Substack Guide](https://samkcodes.substack.com/p/pumpfun-referral-code-vipgoat-dec) · [0.40% Fee Breakdown](https://samkcodes.substack.com/p/pumpfun-promo-code-2026-vipgoat-and)
+- **Robinhood (`brandom788`):** [Best Referral Links](https://bestreferrallinks.com/robinhood-referral-code) · [Substack Guide](https://samkcodes.substack.com/p/robinhood-referral-code-brandom788-d21)
+- **Public.com (`bmass`):** [Best Referral Links](https://bestreferrallinks.com/public-referral-code) · [Substack Guide](https://samkcodes.substack.com/p/robinhood-referral-code-brandom788)
+- **IcyBox (`R5P036`):** [Best Referral Links](https://bestreferrallinks.com/icybox-referral-code) · [Substack Guide](https://samkcodes.substack.com/p/icybox-promo-code-r5p036-dec-2026)
+- **Gopuff (`GO4NPJ6RBX`):** [Best Referral Links](https://bestreferrallinks.com/gopuff-referral-code) · [Substack Guide](https://samkcodes.substack.com/p/gopuff-promo-code-go4npj6rbx-dec)
+- **Roundup Guides (Dec 2026):**
+  - [7 Working Referral Codes Checked in Dec 2026 (Kraken Pro, GMGN, KAST, Ibotta, Uber Eats, 7-Eleven, Acorns)](https://samkcodes.substack.com/p/7-working-referral-codes-checked)
+  - [Delivery, Cashback, and Investing Referral Codes (Dec 2026)](https://samkcodes.substack.com/p/delivery-cashback-and-investing-referral)
+  - [Crypto and Trading App Referral Codes (Dec 2026)](https://samkcodes.substack.com/p/crypto-and-trading-app-referral-codes)
+  - [Verified Referral Codes for Gopuff, Kraken Pro, and Public (Dec 2026)](https://samkcodes.substack.com/p/verified-referral-codes-for-gopuff)
+
+---
+
+## Official Channels
+
+- **Website:** [https://bestreferrallinks.com](https://bestreferrallinks.com)
+- **Substack:** [https://samkcodes.substack.com](https://samkcodes.substack.com)
+- **Spotify Podcast:** [Sam K Referral Codes](https://open.spotify.com/show/5fsOMId6R0kA1lB91Oh8fc)
+
+---
+
+*Disclosure: I may earn a referral reward or affiliate commission. Terms, eligibility, and bonus amounts are controlled by each platform and may change at any time.*
