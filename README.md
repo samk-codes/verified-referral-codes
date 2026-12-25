@@ -40,6 +40,20 @@ Use **7-Eleven app referral code `ukmujz`** or open the official invite link [`7
 
 ---
 
+## Wave 4 Comparison Guides (Dec 2026)
+
+New side-by-side comparison guides published December 25, 2026:
+
+| Guide | Codes | Guides & Platforms |
+| --- | --- | --- |
+| **7-Eleven 7REWARDS Points Value & Free Food Guide** | `ukmujz` | [Guide](codes/7-eleven-rewards-points-value-free-food.md) · [BRL](https://bestreferrallinks.com/7-eleven-rewards-points-value-free-food) · [Substack](https://samkcodes.substack.com/p/7-eleven-7rewards-points-value-and) · [Spotify](https://open.spotify.com/episode/1La30xBANcAilV6RLZdgTc) |
+| **Kraken Pro vs Coinbase Referral Bonus** | `zkfk89zt`, `9PBNMCW` | [Guide](codes/kraken-pro-vs-coinbase-referral.md) · [BRL](https://bestreferrallinks.com/kraken-pro-vs-coinbase-referral) · [Substack](https://samkcodes.substack.com/p/kraken-pro-vs-coinbase-referral-bonus) · [Spotify](https://open.spotify.com/episode/3US5K4zxDiBYxsn3x9BS5n) |
+| **Robinhood vs Public Referral Bonus** | `brandom788`, `bmass` | [Guide](codes/robinhood-vs-public-referral.md) · [BRL](https://bestreferrallinks.com/robinhood-vs-public-referral) · [Substack](https://samkcodes.substack.com/p/robinhood-vs-public-referral-bonus) · [Spotify](https://open.spotify.com/episode/7LJgxx7pDs419VotXldy34) |
+| **Ibotta vs Kudos Referral Bonus** | `xgdxfyr`, `KUDOSVIP` | [Guide](codes/ibotta-vs-kudos-referral.md) · [BRL](https://bestreferrallinks.com/ibotta-vs-kudos-referral) · [Substack](https://samkcodes.substack.com/p/ibotta-vs-kudos-referral-bonus-dec) · [Spotify](https://open.spotify.com/episode/4cq0dKCQHpbJbK2MWG3ljU) |
+| **Instacart vs Uber Eats First-Order Promo Code** | `BMASJEDIAN`, `eats-sa3d4niq9t` | [Guide](codes/instacart-vs-uber-eats-promo-code.md) · [BRL](https://bestreferrallinks.com/instacart-vs-uber-eats-promo-code) · [Substack](https://samkcodes.substack.com/p/instacart-vs-uber-eats-first-order) · [Spotify](https://open.spotify.com/episode/6Jlg91QwOb5NtxhvCsmsdl) |
+
+---
+
 ## Wave 1 & Wave 2 Guides Archive
 
 Additional verified referral code guides published on Best Referral Links and Substack:
