@@ -86,3 +86,8 @@ Additional verified referral code guides published on Best Referral Links and Su
 ---
 
 *Disclosure: I may earn a referral reward or affiliate commission. Terms, eligibility, and bonus amounts are controlled by each platform and may change at any time.*
+| [Is Kudos Legit and Worth It?](codes/is-kudos-legit-worth-it.md) | Code: KUDOSVIP (https://joinkudos.go.link/fI1Lo?adj_label=KUDOSVIP) | [Live Guide](https://bestreferrallinks.com/is-kudos-legit-worth-it) | Dec 25, 2026 |
+| [Is KAST Legit and Worth It?](codes/is-kast-legit-worth-it.md) | Code: B4BBSID8 (https://app.kast.xyz/referral/B4BBSID8) | [Live Guide](https://bestreferrallinks.com/is-kast-legit-worth-it) | Dec 25, 2026 |
+| [Is GMGN Legit and Worth It?](codes/is-gmgn-legit-worth-it.md) | Code: viptrades (https://gmgn.ai/r/viptrades) | [Live Guide](https://bestreferrallinks.com/is-gmgn-legit-worth-it) | Dec 25, 2026 |
+| [Is Public.com Legit and Worth It?](codes/is-public-com-legit-worth-it.md) | Code: bmass (https://share.public.com/bmass) | [Live Guide](https://bestreferrallinks.com/is-public-com-legit-worth-it) | Dec 25, 2026 |
+| [Is Gopuff Fam Worth It?](codes/is-gopuff-fam-worth-it.md) | Code: GO4NPJ6RBX (https://s.gopuff.com/a/56CSKT) | [Live Guide](https://bestreferrallinks.com/is-gopuff-fam-worth-it) | Dec 25, 2026 |
